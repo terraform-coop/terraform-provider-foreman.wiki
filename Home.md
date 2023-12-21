@@ -43,7 +43,7 @@ And for Katello:
 | katello content views |   | issue #140  |
 | katello errata |  |  | 
 | katello host_collections |  |  |
-| katello lifecycle environments |  | issue #141  |
+| katello lifecycle environments | x | issue #141, implemented in [PR #149](https://github.com/terraform-coop/terraform-provider-foreman/pull/149)  |
 | katello packages |  |  | 
 | katello products | x | latest fix not yet released (PR #142) |
 | katello repositories | x | fixes released in #143, to be tested |
